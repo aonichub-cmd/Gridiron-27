@@ -1,0 +1,35 @@
+{
+  "name": "gridiron-27-pc",
+  "version": "1.0.0",
+  "description": "Original PC arcade football game",
+  "main": "main.js",
+  "author": "Game Creator",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.gridiron27.pc",
+    "productName": "GRIDIRON 27",
+    "files": [
+      "index.html",
+      "main.js",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "artifactName": "GRIDIRON-27-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
